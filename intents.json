@@ -1,0 +1,59 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What symptoms are you facing?"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "see you",
+        "goodbye"
+      ],
+      "responses": [
+        "Take care! Feel free to reach out anytime.",
+        "Goodbye! Stay healthy."
+      ]
+    },
+
+    {
+      "tag": "symptom_query",
+      "patterns": [
+        "I have fever and cough",
+        "I am feeling dizzy",
+        "I have stomach pain",
+        "my head hurts",
+        "I am experiencing cold"
+      ],
+      "responses": [
+        "I’m analyzing your symptoms… please wait.",
+        "Got it! Let me check possible conditions for you."
+      ]
+    },
+
+    {
+      "tag": "first_aid",
+      "patterns": [
+        "what should I do for fever",
+        "how to reduce cough",
+        "remedy for headache"
+      ],
+      "responses": [
+        "For fever, stay hydrated and rest. If it persists, consult a doctor.",
+        "For a headache, drink water and avoid screen strain."
+      ]
+    }
+  ]
+}
